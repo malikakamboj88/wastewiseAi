@@ -1,0 +1,3 @@
+model,store_product_days,total_demand,total_unmet_demand,stockout_days,total_orders_placed,total_replenishment_received,average_ending_inventory,final_outstanding_orders,store_product_pairs,unmet_demand_rate_pct,stockout_day_rate_pct
+Baseline,137536,147884.832,13024.158778286002,12182,133606.3645809382,133606.3645809382,5.205068924219649,0.0,4912,8.806960526070723,8.85731735691019
+LightGBM,137536,147884.832,9373.952127580864,11052,137349.07402431406,137349.07402431406,5.334211175698544,0.0,4912,6.338683961571437,8.035714285714286

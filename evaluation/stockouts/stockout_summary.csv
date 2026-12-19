@@ -1,0 +1,9 @@
+metric,value
+total_records,4500000.0
+stockout_affected_records,1992006.0
+full_stockout_records,181791.0
+stockout_affected_rate_pct,44.2668
+full_stockout_rate_pct,4.0398000000000005
+sampled_hourly_status_values,1080000.0
+sampled_hourly_status_ones,270250.0
+sampled_hourly_status_one_rate_pct,25.02314814814815

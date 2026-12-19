@@ -1,0 +1,2 @@
+store_product_pairs,records_used,lead_time_days_assumed,review_period_days_assumed,assumed_stock_coverage_days,service_level_approx_pct,pairs_at_reorder_threshold,total_illustrative_order_quantity,mean_adjusted_daily_demand
+4912,88416,3,7,2,95,4912,56326.0,1.2132661648094945

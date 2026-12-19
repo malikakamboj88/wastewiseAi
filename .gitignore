@@ -1,0 +1,3 @@
+.venv/
+database/wastewise.db
+data/train.parquet
